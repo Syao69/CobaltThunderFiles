@@ -1,12 +1,12 @@
 name = "Cobalt Thunder"
 author = "Syao69"
-version = "3.9.8"
+version = "3.9.9"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "68c84b20fb8180772fbdd8757c29085d7aae1528b912cb7659c764871919f3ef"
+hash = "591af29d92414625efb5796eb8c5900e24f865f70dad4d5a6ba22f7814918083"
 
 [versions]
 minecraft = "1.21.1"
