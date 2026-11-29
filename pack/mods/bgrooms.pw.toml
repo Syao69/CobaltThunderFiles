@@ -1,8 +1,8 @@
 name = "Cobalt Thunder Battleground"
-filename = "bgrooms-3.3.7.jar"
+filename = "bgrooms-3.4.0.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/Syao69/CobaltThunderFiles/main/files/bgrooms-3.3.7.jar"
+url = "https://raw.githubusercontent.com/Syao69/CobaltThunderFiles/main/files/bgrooms-3.4.0.jar"
 hash-format = "sha1"
-hash = "854bd009f6179bd8ce71a0ec91d10152912e8528"
+hash = "b7ad185e48b3db4a3919a9f555ceef19aafe2a07"
