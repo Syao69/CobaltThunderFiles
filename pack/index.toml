@@ -90,6 +90,11 @@ hash = "bb806c15f66ae828ec32641b0f4ce73669dda7f737cf4e2937ec26d4ac529c6e"
 metafile = true
 
 [[files]]
+file = "mods/worldedit.pw.toml"
+hash = "25c5e823ff140c62bcd72efa2b1fbf1e7d233c472a0eeb08bea87e844f62e472"
+metafile = true
+
+[[files]]
 file = "mods/yetanotherconfiglib.pw.toml"
 hash = "598aa7a173091fecef795436c05fa04565c075f80385ce5181bed0cea9c0983e"
 metafile = true
