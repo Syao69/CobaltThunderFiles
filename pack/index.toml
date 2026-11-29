@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/bgrooms.pw.toml"
-hash = "542441bd2225be8ed167d91bf6770dde6711b4dde3a8f1d1f5a98226479669ab"
+hash = "6debe57af1de6679c5c9971e36256a2f8564af72319646db95fa88a59e637a4b"
 metafile = true
 
 [[files]]
@@ -47,6 +47,11 @@ metafile = true
 [[files]]
 file = "mods/reese-s-sodium-options.pw.toml"
 hash = "b5df6cd1f6aff9cb909aaddceb489c641d068560caa0bfc6cd66ad14bea972f6"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "62bb2af351d061ec4cbd1d6f4e2e114cac8a37361b97242ca33f251154baffb3"
 metafile = true
 
 [[files]]
