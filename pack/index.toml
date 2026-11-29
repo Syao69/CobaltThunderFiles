@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/bgrooms.pw.toml"
-hash = "c1e2d564e6222b4a3be42bd8fa62670be34212ad99b5e5322eb4dce8ca6ecdc4"
+hash = "7296435a7968dcc14d6f80e692f1fbbd21bab2f3b4eb967abe2225b8c819ab68"
 metafile = true
 
 [[files]]
@@ -42,6 +42,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "16ff5958d20edba06c0fd99beb5c03c2acbb094dbf26eeb646b60455fabde86a"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "9e95bc00e1a4e1192c526a36d59983a00d09703acdcece5379eb0bd6b0e192d9"
 metafile = true
 
 [[files]]
