@@ -1,0 +1,13 @@
+name = "Cobalt Thunder"
+author = "Syao69"
+version = "3.2.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9be4566fbfdf738fed595a121639ef44fe5e40b239db81b9c5d035a1d930df43"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
