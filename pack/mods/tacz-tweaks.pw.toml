@@ -1,0 +1,13 @@
+name = "TaCZ Tweaks"
+filename = "tacz-tweaks-3.0.0-alpha.12-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9809/821/tacz-tweaks-3.0.0-alpha.12-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "98409b065b0a1597c1be948cc1e121147d66bf00"
+
+[update]
+[update.curseforge]
+file-id = 9809821
+project-id = 1193263

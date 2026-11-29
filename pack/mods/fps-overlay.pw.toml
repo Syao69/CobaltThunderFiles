@@ -1,0 +1,13 @@
+name = "FPS Overlay"
+filename = "FpsOverlay-neoforge-1.21.1-5.4.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8354/852/FpsOverlay-neoforge-1.21.1-5.4.jar"
+hash-format = "sha1"
+hash = "815e7ed1b2ae23eb4d49e4c7328719e28e5592ca"
+
+[update]
+[update.curseforge]
+file-id = 8354852
+project-id = 1341801

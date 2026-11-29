@@ -1,0 +1,13 @@
+name = "CS2 - Knives"
+filename = "cs2knives-2.1.0-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9825/145/cs2knives-2.1.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "ddfb6bd2cc32285d5251a3d5e92ce5d47b0d82d6"
+
+[update]
+[update.curseforge]
+file-id = 9825145
+project-id = 1772742

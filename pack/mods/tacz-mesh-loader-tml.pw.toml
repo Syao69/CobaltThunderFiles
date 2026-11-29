@@ -1,0 +1,13 @@
+name = "TacZ Mesh Loader [TML]"
+filename = "tacz-mesh-loader-neoforge-1.21.1-0.2.1-hotfix2.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9644/13/tacz-mesh-loader-neoforge-1.21.1-0.2.1-hotfix2.jar"
+hash-format = "sha1"
+hash = "273fd87c440da26e738cb1af7e290d236ec62631"
+
+[update]
+[update.curseforge]
+file-id = 9644013
+project-id = 1549522

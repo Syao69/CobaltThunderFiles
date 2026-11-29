@@ -1,0 +1,13 @@
+name = "TACZ: Advanced Skin System (NEOFORGE)"
+filename = "mcpskins-1.2.0-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9690/693/mcpskins-1.2.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "d81ae02a2fbeb8d1c85d2fa36a299f79b5a9900c"
+
+[update]
+[update.curseforge]
+file-id = 9690693
+project-id = 1620285
