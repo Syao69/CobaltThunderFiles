@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/bgrooms.pw.toml"
-hash = "56905fb618fbf7c298d9d7ff62c03a90f46d18e9a259e027ff8b77bd8fdf63e9"
+hash = "c1e2d564e6222b4a3be42bd8fa62670be34212ad99b5e5322eb4dce8ca6ecdc4"
 metafile = true
 
 [[files]]
