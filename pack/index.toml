@@ -5,13 +5,18 @@ file = "config/bgrooms-client.json"
 hash = "ba1807928f1f07d8c754905458acfc86813b5cd72c847f666efaa022cdb1a00c"
 
 [[files]]
+file = "config/iris.properties"
+hash = "9a4fe7240a48c3daa9d59ed94e2cfb2baf4bf063f49ee58675dce2d2fcf7d8b3"
+preserve = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "897ea1acc2c34de6e237d246323cfac14e1d45745dedc8c9ff8dee80356beeb5"
 metafile = true
 
 [[files]]
 file = "mods/bgrooms.pw.toml"
-hash = "4d57d292bd39762a6699c8fd05fa8ce91923548c08643f082665b46c2a48804b"
+hash = "602ed41749f367cf6d83fe06f69598ab544d321b536d2d22d20a014f18810123"
 metafile = true
 
 [[files]]
@@ -108,6 +113,11 @@ metafile = true
 file = "mods/yetanotherconfiglib.pw.toml"
 hash = "598aa7a173091fecef795436c05fa04565c075f80385ce5181bed0cea9c0983e"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "94d8c64f237eb9a262b05e3e94e12d632158d51ece71636cea24af73f3b28b84"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-shaders-unbound.pw.toml"

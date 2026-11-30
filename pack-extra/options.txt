@@ -1,0 +1,12 @@
+version:3955
+lang:ru_ru
+onboardAccessibility:false
+narrator:0
+soundCategory_music:0.0
+renderDistance:6
+simulationDistance:5
+enableVsync:false
+maxFps:260
+joinedFirstServer:true
+skipMultiplayerWarnings:true
+tutorialStep:none
