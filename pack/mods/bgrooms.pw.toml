@@ -1,8 +1,8 @@
 name = "Ace"
-filename = "bgrooms-3.12.2.jar"
+filename = "bgrooms-3.12.3.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/Syao69/CobaltThunderFiles/main/files/bgrooms-3.12.2.jar"
+url = "https://raw.githubusercontent.com/Syao69/CobaltThunderFiles/main/files/bgrooms-3.12.3.jar"
 hash-format = "sha1"
-hash = "c9b094520f27229c4b727f3811263e373e22b459"
+hash = "afcb8704ea212f9f6750c4208ca1d1001e3486f4"
