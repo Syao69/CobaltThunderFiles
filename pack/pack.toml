@@ -1,12 +1,12 @@
 name = "Ace"
 author = "Syao69"
-version = "3.12.5"
+version = "3.12.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "46872fc706f82a9e2d1bbb7e1f6a33cc201829079200ab3808270bfb5868f5ee"
+hash = "fa152c48df89723df53e8784d8710af42aa2cfc0a9415f407ec685cbf8115c17"
 
 [versions]
 minecraft = "1.21.1"
