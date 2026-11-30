@@ -10,3 +10,4 @@ maxFps:260
 joinedFirstServer:true
 skipMultiplayerWarnings:true
 tutorialStep:none
+darkMojangStudiosBackground:true

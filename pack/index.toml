@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/bgrooms.pw.toml"
-hash = "602ed41749f367cf6d83fe06f69598ab544d321b536d2d22d20a014f18810123"
+hash = "d8a971d3fe6ce37dbe5d40e2470441c22b49a274423a3fbbe81c13c92880f640"
 metafile = true
 
 [[files]]
@@ -116,7 +116,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "94d8c64f237eb9a262b05e3e94e12d632158d51ece71636cea24af73f3b28b84"
+hash = "9658d9bc9d692651ea814e1f793ba0c8e8d888d1d1bbc328372bbcd550a79df2"
 preserve = true
 
 [[files]]
