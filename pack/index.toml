@@ -30,6 +30,16 @@ hash = "fb39bd64459a6f481d0ae22af7920589814b3e6c6fb9ca840ce8420122dc9282"
 metafile = true
 
 [[files]]
+file = "mods/entity-culling-fabric-forge.pw.toml"
+hash = "45b4a2ca71316679fc71b8ad68b86090337c0e5739432ed8908c887dcc21f525"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-neo-forge.pw.toml"
+hash = "c132a0f93b87521f974db20c2296fee5f1baeb534eef014f0297d0624415d310"
+metafile = true
+
+[[files]]
 file = "mods/fps-overlay.pw.toml"
 hash = "cc77bd940f5de62244fde5823558e9960940bf0e2d020f6047bc1c37115faccf"
 metafile = true
@@ -40,6 +50,11 @@ hash = "88ab15ed1db550a0d71974c9081e0730ac926c1a941a09dec522c1d9b6b543c2"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "1a3d14cf590e597d7bf02e0dc1129a390bb2c629dfebc110e587318e7c6214dd"
+metafile = true
+
+[[files]]
 file = "mods/iris-shaders.pw.toml"
 hash = "fa06e3a0cf73f08cb0eb82b696a12a6994e9d5277bc134f96a1af0ddf5852bdc"
 metafile = true
@@ -47,6 +62,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "16ff5958d20edba06c0fd99beb5c03c2acbb094dbf26eeb646b60455fabde86a"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "0f374f306ae4124f3e6f6696f71489f63b0829e130e4aad8d2e9996dc8b26437"
 metafile = true
 
 [[files]]
